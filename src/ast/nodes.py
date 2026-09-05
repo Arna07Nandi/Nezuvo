@@ -15,6 +15,14 @@ class NumberLiteral:
     def __repr__(self):
         return f"NumberLiteral({self.value})"
 
+class Identifier:
+
+    def __init__(self, name):
+        self.name = name
+
+    def __repr__(self):
+        return f"Identifier({self.name})"
+
 class BinaryExpression:
 
     def __init__(self, left, operator, right):
@@ -24,3 +32,12 @@ class BinaryExpression:
 
     def __repr__(self):
         return f"BinaryExpression({self.left}, {self.operator}, {self.right})"
+    
+
+class Program:
+
+    def __init__(self):
+        self.statements = []
+
+    def __repr__(self):
+        return f"Program({self.statements})"

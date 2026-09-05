@@ -1,9 +1,5 @@
-from src.ast.nodes import BinaryExpression, NumberLiteral
+from src.ast.nodes import Identifier
 
-node = BinaryExpression(
-    NumberLiteral(10),
-    "+",
-    NumberLiteral(8)
-)
+node = Identifier("age")
 
 print(node)

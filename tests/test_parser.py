@@ -1,8 +1,7 @@
 from src.lexer import Lexer
 from src.parser import Parser
 
-
-lexer = Lexer("10 + 8 * 2")
+lexer = Lexer("age + 10")
 
 parser = Parser(lexer)
 
